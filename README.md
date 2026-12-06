@@ -17,6 +17,10 @@ Experience the deployed AI Eval Sentinel application:
 
 The application is deployed using Vercel (Frontend) and Render (Backend).
 
+## Project Demo Video
+
+https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view
+
 ## 1. Project Overview
 
 The **AI Response Quality Evaluator Agent** is an intelligent multi-agent platform designed to evaluate the quality and reliability of AI-generated responses.
